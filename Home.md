@@ -9,5 +9,5 @@ Journey learning Python and git.
 * https://github.com/karan/Projects
 * https://www.python.org/dev/peps/pep-0008/
 
-## Upcoming projects:<br>
-* tbd
+## Projects:<br>
+* https://github.com/raresteak/py/projects
