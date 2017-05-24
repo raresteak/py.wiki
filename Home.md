@@ -1,11 +1,11 @@
-#Welcome to the py wiki!
+# Welcome to the py wiki!
 
 Journey learning Python and git.   
 
-##References:<br>
+## References:<br>
 * "Automate the Boring Stuff with Python" By Al Sweigart
 * http://www.cogsci.rpi.edu/~destem/gamedev/python.pdf
 * https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf
 
-##Upcoming projects:<br>
+## Upcoming projects:<br>
 * tbd
