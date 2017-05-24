@@ -6,6 +6,7 @@ Journey learning Python and git.
 * "Automate the Boring Stuff with Python" By Al Sweigart
 * http://www.cogsci.rpi.edu/~destem/gamedev/python.pdf
 * https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf
+* https://github.com/karan/Projects
 
 ## Upcoming projects:<br>
 * tbd
